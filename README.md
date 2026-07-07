@@ -5,7 +5,7 @@ Chrome browser extension that is builded for hunting malicious , phishing and ot
 **How to use our Phishing Detection Chrome Extension**
 
 STEP 1 : Download the folder named CamsGuard.zip file from here
-          link for downloading:https://github.com/Clins-Thomas/CAMS-Guard.git
+          link for downloading:https://github.com/msafin013/CAMS-Guard.git
 
 STEP 2 : Unzip the file from the Downloaded Location
 
